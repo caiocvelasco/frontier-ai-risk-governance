@@ -3,10 +3,10 @@ project:
   output-dir: _site
 
 website:
-  title: "Frontier AI Risk Governance Lab | Policy Concept"
+  title: "Frontier AI Risk Governance | AI Governance Lab"
   navbar: false
   page-footer:
-    center: "Independent policy concept by Caio Velasco · No institutional affiliation or endorsement implied"
+    center: "Independent policy research concept by Caio Velasco · AI Governance Lab · No institutional affiliation or endorsement implied"
 
 format:
   html:

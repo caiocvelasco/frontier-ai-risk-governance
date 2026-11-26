@@ -1,15 +1,28 @@
 ---
-title: "Frontier AI Risk Governance Lab"
+title: "Frontier AI Risk Governance"
 subtitle: "From safety evaluations to European policy decisions"
 ---
 
-::: {.eyebrow}
-INDEPENDENT POLICY CONCEPT · NOVEMBER 2026
-:::
+```{=html}
+<nav class="lab-project-bar" aria-label="AI Governance Lab project navigation">
+  <div class="lab-project-brand">
+    <a href="https://aigovernancelab.org/" target="_self">AI Governance Lab</a>
+    <span class="lab-project-separator" aria-hidden="true">/</span>
+    <span class="lab-project-category">Projects</span>
+  </div>
+  <a class="lab-project-back" href="https://aigovernancelab.org/projects.html" target="_self"><span aria-hidden="true">←</span> All projects</a>
+</nav>
+<div class="lab-project-tags" aria-label="Project classification">
+  <span class="pillar-tag">Governance of AI</span>
+  <span class="application-tag">Frontier AI</span>
+  <span class="application-tag">Risk &amp; Regulation</span>
+</div>
+<div class="eyebrow lab-project-stage">RESEARCH PROJECT · CONCEPT STAGE · NOVEMBER 2026</div>
+```
 
 ::: {.hero}
 ::: {.hero-content}
-<span class="hero-kicker">FRONTIER AI RISK GOVERNANCE · POLICY CONCEPT</span>
+<span class="hero-kicker">FRONTIER AI RISK GOVERNANCE</span>
 
 # From Safety Evaluations to Policy Action
 

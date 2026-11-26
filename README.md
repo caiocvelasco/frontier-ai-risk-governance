@@ -1,6 +1,8 @@
-# Frontier AI Risk Governance Lab
+# Frontier AI Risk Governance
 
 **From safety evaluations to European policy decisions**
+
+A research project at the concept stage within the [AI Governance Lab](https://aigovernancelab.org/), under **Governance of AI**, with application areas **Frontier AI** and **Risk & Regulation**.
 
 An independent, one-page [Quarto](https://quarto.org/) **policy concept** asking how European decision-makers should interpret frontier AI safety evaluations when considering appropriate oversight or safeguards.
 
@@ -52,6 +54,6 @@ Publish **from this repository**, not the original GovAI-oriented repository:
 quarto publish gh-pages
 ```
 
-If using this publishing approach, configure GitHub Pages for the `gh-pages` branch. No additional images are required for the page to render; the profile area uses a text placeholder by design.
+If using this publishing approach, configure GitHub Pages for the `gh-pages` branch. Keep the existing `images/caio_ucla.JPG` portrait in place; it is referenced by the page and is not included in this update.
 
 © 2026 Caio Velasco.
